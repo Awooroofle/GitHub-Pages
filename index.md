@@ -1,4 +1,4 @@
 ---
 title: Welcome to my blog!
-paragraph:Hello world
+paragraph: Hello world
 ---
